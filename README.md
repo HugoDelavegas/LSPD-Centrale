@@ -29,23 +29,23 @@ Temps réel    Socket.IO (dispatch, mandats)
 Authentification    Discord OAuth2 + JWT
 - Structure du projet
 centrale-sapd/
--├── client/
--│   ├── src/
--│   │   ├── components/      # Sidebar, cartes de stats, graphiques…
--│   │   ├── pages/           # Accueil, Effectifs, Dispatch, Carte…
--│   │   ├── hooks/
--│   │   ├── lib/
--│   │   └── main.tsx
--│   └── package.json
--├── server/
--│   ├── src/
--│   │   ├── routes/
--│   │   ├── controllers/
--│   │   ├── middlewares/     # auth, permissions par grade
--│   │   └── index.ts
--│   ├── prisma/schema.prisma
--│   └── package.json
--└── README.md
+├── client/
+│   ├── src/
+│   │   ├── components/      # Sidebar, cartes de stats, graphiques…
+│   │   ├── pages/           # Accueil, Effectifs, Dispatch, Carte…
+│   │   ├── hooks/
+│   │   ├── lib/
+│   │   └── main.tsx
+│   └── package.json
+├── server/
+│   ├── src/
+│   │   ├── routes/
+│   │   ├── controllers/
+│   │   ├── middlewares/     # auth, permissions par grade
+│   │   └── index.ts
+│   ├── prisma/schema.prisma
+│   └── package.json
+└── README.md
 - Modèle de données (aperçu)
 Agent : id, matricule, nom, grade, service, heures_de_service
 Service : LSPD, SAHP, BCSO
